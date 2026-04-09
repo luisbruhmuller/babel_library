@@ -1,0 +1,48 @@
+     body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            text-align: center;
+            margin-top: 150px;
+        }
+
+        .logo {
+            font-size: 60px;
+            font-weight: bold;
+            color: #4285F4;
+        }
+
+        .logo span:nth-child(2) { color: #EA4335; }
+        .logo span:nth-child(3) { color: #FBBC05; }
+        .logo span:nth-child(4) { color: #4285F4; }
+        .logo span:nth-child(5) { color: #34A853; }
+        .logo span:nth-child(6) { color: #EA4335; }
+
+        .search-box {
+            margin-top: 20px;
+        }
+
+        input[type="text"] {
+            width: 400px;
+            padding: 12px;
+            border-radius: 25px;
+            border: 1px solid #ddd;
+            outline: none;
+            font-size: 16px;
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            background-color: #f8f9fa;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            border: 1px solid #ccc;
+        }
